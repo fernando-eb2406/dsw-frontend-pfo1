@@ -2,11 +2,9 @@
 
 Este repositorio contiene el código de mi primer portafolio web personal, desarrollado como parte de los requisitos de la Práctica Formativa Obligatoria 1.
 
----
-
 ## URL del Proyecto Desplegado
 
-Link de Vercel:[Landing page](https://dsw-frontend-pfo1.vercel.app/)
+Link de Vercel: [Landing page](https://dsw-frontend-pfo1.vercel.app/)
 
 ## Decisiones Técnicas y de Diseño
 
